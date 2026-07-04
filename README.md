@@ -14,4 +14,4 @@ Repository ini berisi kode untuk mendeteksi komentar *cyberbullying* dalam bahas
 3. Jalankan `deteksi_cyber_bullying.ipynb` menggunakan Jupyter Notebook atau Google Colab.
 
 ## Dataset
-Dataset yang digunakan berasal dari [Sebutkan sumber jika ada, misal: Twitter/Kaggle].
+Dataset yang digunakan berasal dari Kaggle.
